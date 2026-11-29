@@ -20,6 +20,7 @@ docker run -d \
   postgres:alpine
 ```
 ![](/images/postgresql/postgresql1.png)
+
 Пароль `mysecretpassword`
 
 Подключаемся к базе данных

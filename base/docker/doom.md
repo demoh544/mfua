@@ -37,5 +37,6 @@ docker build -t doomcr:latest .
 - `up` - идти вперед
 - `down` - идти назад
 - `space` - стрелять
+
 ![](/images/doom/doom2.png)
 ![](/images/doom/doom3.png)

@@ -31,6 +31,7 @@ docker run -d \
 docker exec -it my-mysql mysql -u root -p
 ```
 ![](/images/mysql/mysql2.png)
+
 Пароль нужно ввести тот который вводили при запуске контейнера тоесть `rootpassword`
 
 ### Работа контейнера
