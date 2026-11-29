@@ -1,5 +1,4 @@
 Для удобства сносим старые контейнеры
-
 ### Останавливаем контейнеры
 
 ```
@@ -7,8 +6,7 @@ docker stop $(docker ps -q)
 ```
 ![](/images/prune/prune1.png)
 
-И удалаем их
-
+И удаляем их
 ```
 docker container prune
 ```
