@@ -12,12 +12,7 @@
 - [GIT](/base/GIT.md)
 - [bash](/base/bash.md)
 - [docker](/base/docker/docker.md)
-	- [nginx](/base/docker/nginx.md)
-	- [apache](/base/docker/apache.md)
-	- [adminer](/base/docker/adminer.md)
-	- [httpserver](/base/docker/httpserver.md)
-	- [jira](/base/docker/jira.md)
-	- [libredb-studio](/base/docker/libredb-studio.md)
+	- [docker-images](/base/docker/docker-images.md)
 
 ---
 
