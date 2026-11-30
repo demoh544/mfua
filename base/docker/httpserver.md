@@ -18,7 +18,7 @@ docker container prune
 ```
 mkdir HTTPserver && cd HTTPserver && touch test.txt && echo "Hello from HTTP server" > test.txt
 ```
-![](httpserver1.png)
+![](/images/httpserver/httpserver1.png)
 
 Запускаем контейнер в дериктории
 ```
@@ -28,8 +28,8 @@ docker run -d \
   -v $(pwd):/usr/share/nginx/html \
   nginx:alpine
 ```
-![](httpserver2.png)
+![](/images/httpserver/httpserver2.png)
 
 Результат можно проверить по http://localhos8082/text.txt
 
-![](httpserver3.png)
+![](/images/httpserver/httpserver3.png)
