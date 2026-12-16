@@ -5,6 +5,7 @@ mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
 ```
 
 Далее создаем файл `Dockerfile` например в моем случае с помощью `neovim`
+
 ![](/images/dockerfile/hello-world/hello-world1.png)
 
 ### Создаем контейнер и запускаем
