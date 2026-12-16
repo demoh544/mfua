@@ -7,7 +7,7 @@
 3. [Apache](/base/docker/apache.md)
 4. [Adminer](/base/docker/adminer.md)
 5. [Alt linux](/base/docker/alt_linux.md)
-6. [Сайт на apache](apache_static_site)
+6. [Сайт на apache](/base/docker/apache_static_site.md)
 7. [Metasploitable2](/base/docker/metasploitable2.md)
 8. [PostgreSQL](/base/docker/postgreSQL.md)
 9. [Redis](/base/docker/redis.md)
