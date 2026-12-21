@@ -98,9 +98,9 @@ ENV QT_QPA_PLATFORM=xcb
 CMD ["./build/qt6-app"]
 ```
 
-![](images/dockerfile/qt6-cpp/qt6-cpp1.png)
+![](/images/dockerfile/qt6-cpp/qt6-cpp1.png)
 
-![](images/dockerfile/qt6-cpp/qt6-cpp2.png)
+![](/images/dockerfile/qt6-cpp/qt6-cpp2.png)
 
 ### Собираем контейнер
 
@@ -109,7 +109,7 @@ newgrp docker
 docker build -t qt6-app .
 ```
 
-![](images/dockerfile/qt6-cpp/qt6-cpp3.png)
+![](/images/dockerfile/qt6-cpp/qt6-cpp3.png)
 
 ### Проверяем работу
 Запускаем контейнер
@@ -120,4 +120,4 @@ docker run -it --rm \
   qt6-app
 ```
 
-![](images/dockerfile/qt6-cpp/qt6-cpp4.png)
+![](/images/dockerfile/qt6-cpp/qt6-cpp4.png)

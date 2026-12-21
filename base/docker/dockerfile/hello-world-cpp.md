@@ -31,7 +31,7 @@ COPY --from=build /app/hello /usr/local/bin/hello
 CMD ["hello"]
 ```
 
-![](images/dockerfile/hello-world-cpp/hello-world-cpp1.png)
+![](/images/dockerfile/hello-world-cpp/hello-world-cpp1.png)
 
 ### Собираем контейнер
 
@@ -39,20 +39,20 @@ CMD ["hello"]
 docker build -t cpp-hello .
 ```
 
-![](images/dockerfile/hello-world-cpp/hello-world-cpp2.png)
+![](/images/dockerfile/hello-world-cpp/hello-world-cpp2.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run --rm cpp-hello
 ```
 
-![](images/dockerfile/hello-world-cpp/hello-world-cpp3.png)
+![](/images/dockerfile/hello-world-cpp/hello-world-cpp3.png)
 
 Также можно войти в нутрь контейнера
 ```
 docker run -it --entrypoint sh cpp-hello
 ```
 
-![](images/dockerfile/hello-world-cpp/hello-world-cpp4.png)
+![](/images/dockerfile/hello-world-cpp/hello-world-cpp4.png)
 
 Выйти можно командой `exit`

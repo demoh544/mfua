@@ -86,9 +86,9 @@ EXPOSE 3000
 CMD ["node", "dist/index.js"]
 ```
 
-![](images/dockerfile/typescript-app/typescript-app1.png)
+![](/images/dockerfile/typescript-app/typescript-app1.png)
 
-![](images/dockerfile/typescript-app/typescript-app2.png)
+![](/images/dockerfile/typescript-app/typescript-app2.png)
 
 ### Собираем контейнер
 
@@ -96,7 +96,7 @@ CMD ["node", "dist/index.js"]
 docker build -t my-ts-app .
 ```
 
-![](images/dockerfile/typescript-app/typescript-app3.png)
+![](/images/dockerfile/typescript-app/typescript-app3.png)
 
 ### Проверяем работу
 Запускаем контейнер
@@ -104,4 +104,4 @@ docker build -t my-ts-app .
 docker run -it --rm my-ts-app
 ```
 
-![](images/dockerfile/typescript-app/typescript-app4.png)
+![](/images/dockerfile/typescript-app/typescript-app4.png)

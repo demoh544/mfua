@@ -45,22 +45,22 @@ EXPOSE 80
 ENTRYPOINT ["dotnet", "MyApp.dll"]
 ```
 
-![](images/dockerfile/dotnet/dotnet1.png)
+![](/images/dockerfile/dotnet/dotnet1.png)
 
 ### Собираем создаем и запускаем контейнер
 ```
 docker build -t myapp .
 ```
 
-![](images/dockerfile/dotnet/dotnet2.png)
+![](/images/dockerfile/dotnet/dotnet2.png)
 
 ```
 docker run -d -p 8081:80 --name myapp myapp
 ```
 
-![](images/dockerfile/dotnet/dotnet3.png)
+![](/images/dockerfile/dotnet/dotnet3.png)
 
 ### Проверяем работу
 Проверить работу контейнера можно по адресу http://localhost:8081
 
-![](images/dockerfile/dotnet/dotnet4.png)
+![](/images/dockerfile/dotnet/dotnet4.png)

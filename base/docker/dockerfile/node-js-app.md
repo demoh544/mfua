@@ -64,9 +64,9 @@ EXPOSE 3000
 CMD ["node", "app.js"]
 ```
 
-![](images/dockerfile/node-js-app/node-js-app1.png)
+![](/images/dockerfile/node-js-app/node-js-app1.png)
 
-![](images/dockerfile/node-js-app/node-js-app2.png)
+![](/images/dockerfile/node-js-app/node-js-app2.png)
 
 
 ### Собираем контейнер
@@ -74,15 +74,15 @@ CMD ["node", "app.js"]
 docker build -t my-node-app .
 ```
 
-![](images/dockerfile/node-js-app/node-js-app3.png)
+![](/images/dockerfile/node-js-app/node-js-app3.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -d -p 3000:3000 --name my-node-app my-node-app
 ```
 
-![](images/dockerfile/node-js-app/node-js-app4.png)
+![](/images/dockerfile/node-js-app/node-js-app4.png)
 
 Для проверки нужно перейди по адресу http://localhost:3000
 
-![](images/dockerfile/node-js-app/node-js-app5.png)
+![](/images/dockerfile/node-js-app/node-js-app5.png)

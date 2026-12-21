@@ -43,7 +43,7 @@ COPY . .
 CMD ["ruby", "app.rb"]
 ```
 
-![](images/dockerfile/ruby/ruby1.png)
+![](/images/dockerfile/ruby/ruby1.png)
 
 ### Собираем контейнер 
 
@@ -51,11 +51,11 @@ CMD ["ruby", "app.rb"]
 docker build -t ruby-app .
 ```
 
-![](images/dockerfile/ruby/ruby2.png)
+![](/images/dockerfile/ruby/ruby2.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -it --rm ruby-app
 ```
 
-![](images/dockerfile/ruby/ruby3.png)
+![](/images/dockerfile/ruby/ruby3.png)

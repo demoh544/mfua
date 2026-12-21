@@ -21,17 +21,17 @@ COPY app.py .
 CMD ["python", "app.py"]
 ```
 
-![](images/dockerfile/python-app/python-app1.png)
+![](/images/dockerfile/python-app/python-app1.png)
 
 ### Собираем создаем и запускаем контейнер
 ```
 docker build -t my-python-app .
 ```
 
-![](images/dockerfile/python-app/python-app2.png)
+![](/images/dockerfile/python-app/python-app2.png)
 
 ```
 docker run --rm my-python-app
 ```
 
-![](images/dockerfile/python-app/python-app3.png)
+![](/images/dockerfile/python-app/python-app3.png)

@@ -76,9 +76,9 @@ USER appuser
 ENTRYPOINT ["java", "-jar", "app.jar"]
 ```
 
-![](images/dockerfile/java-app/java-app1.png)
+![](/images/dockerfile/java-app/java-app1.png)
 
-![](images/dockerfile/java-app/java-app2.png)
+![](/images/dockerfile/java-app/java-app2.png)
 
 
 ### Собираем контейнер
@@ -87,7 +87,7 @@ ENTRYPOINT ["java", "-jar", "app.jar"]
 docker build -t my-java-app .
 ```
 
-![](images/dockerfile/java-app/java-app3.png)
+![](/images/dockerfile/java-app/java-app3.png)
 
 ### Проверяем работу
 Запускаем контейнер
@@ -95,4 +95,4 @@ docker build -t my-java-app .
 docker run --rm my-java-app
 ```
 
-![](images/dockerfile/java-app/java-app4.png)
+![](/images/dockerfile/java-app/java-app4.png)

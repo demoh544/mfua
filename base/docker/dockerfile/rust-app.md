@@ -73,9 +73,9 @@ Dockerfile
 *.md
 ```
 
-![](images/dockerfile/rust-app/rust-app1.png)
+![](/images/dockerfile/rust-app/rust-app1.png)
 
-![](images/dockerfile/rust-app/rust-app2.png)
+![](/images/dockerfile/rust-app/rust-app2.png)
 
 ### Собираем контейнер
 
@@ -83,14 +83,14 @@ Dockerfile
 docker build -t rust-app .
 ```
 
-![](images/dockerfile/rust-app/rust-app3.png)
+![](/images/dockerfile/rust-app/rust-app3.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -it --rm rust-app
 ```
 
-![](images/dockerfile/rust-app/rust-app4.png)
+![](/images/dockerfile/rust-app/rust-app4.png)
 
 Далее нужно зайти в нутрь контейнера
 ```

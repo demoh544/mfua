@@ -59,22 +59,22 @@ if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
 ```
 
-![](images/dockerfile/flask-python/flask-python1.png)
+![](/images/dockerfile/flask-python/flask-python1.png)
 
 ### Собираем создаем и запускаем контейнер
 ```
 docker build -t my-flask-app .
 ```
 
-![](images/dockerfile/flask-python/flask-python2.png)
+![](/images/dockerfile/flask-python/flask-python2.png)
 
 ```
 docker run -d --name my-running-app -p 8082:5000 my-flask-app
 ```
 
-![](images/dockerfile/flask-python/flask-python3.png)
+![](/images/dockerfile/flask-python/flask-python3.png)
 
 ### Провряем работу
 Проверить работу контейнера можно по пути http://localhost:8082
 
-![](images/dockerfile/flask-python/flask-python4.png)
+![](/images/dockerfile/flask-python/flask-python4.png)

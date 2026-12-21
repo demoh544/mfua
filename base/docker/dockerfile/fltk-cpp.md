@@ -65,9 +65,9 @@ RUN mkdir build && cd build && \
 CMD ["./build/fltk_demo"]
 ```
 
-![](images/dockerfile/fltk-cpp/fltk-cpp1.png)
+![](/images/dockerfile/fltk-cpp/fltk-cpp1.png)
 
-![](images/dockerfile/fltk-cpp/fltk-cpp2.png)
+![](/images/dockerfile/fltk-cpp/fltk-cpp2.png)
 
 ### Собираем контейнер
 
@@ -75,7 +75,7 @@ CMD ["./build/fltk_demo"]
 docker build -t fltk-demo .
 ```
 
-![](images/dockerfile/fltk-cpp/fltk-cpp3.png)
+![](/images/dockerfile/fltk-cpp/fltk-cpp3.png)
 ### Проверяем работу
 Запускаем контейнер 
 ```
@@ -88,7 +88,7 @@ docker run -it --rm \
 
 В моем случае на моей системе отсутсвовует x11 и нужно установить пакет `xorg-xhost` на arch иначе выдает ошибку о несуществующей команде. А также надо включить xwayland в своем окружении
 
-![](images/dockerfile/fltk-cpp/fltk-cpp4.png)
+![](/images/dockerfile/fltk-cpp/fltk-cpp4.png)
 
 Для выхода из приложения можно импользовать комбинацию клавиш `ctrl + c` в консоли 
 
@@ -97,6 +97,6 @@ docker run -it --rm \
 docker run -it --entrypoint bash fltk-demo
 ```
 
-![](images/dockerfile/fltk-cpp/fltk-cpp5.png)
+![](/images/dockerfile/fltk-cpp/fltk-cpp5.png)
 
 Выйти можно командой `exit`

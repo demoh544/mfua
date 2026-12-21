@@ -43,7 +43,7 @@ EXPOSE 80
 # Apache запускается автоматически (CMD уже есть в базовом образе)
 ```
 
-![](images/dockerfile/php/php1.png)
+![](/images/dockerfile/php/php1.png)
 
 ### Собираем контейнер
 
@@ -51,15 +51,15 @@ EXPOSE 80
 docker build -t php-app .
 ```
 
-![](images/dockerfile/php/php2.png)
+![](/images/dockerfile/php/php2.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -d -p 8081:80 --name my-php-app php-app
 ```
 
-![](images/dockerfile/php/php3.png)
+![](/images/dockerfile/php/php3.png)
 
 Проверить можно по пути http://localhost:8081
 
-![](images/dockerfile/php/php4.png)
+![](/images/dockerfile/php/php4.png)

@@ -87,9 +87,9 @@ COPY --from=build /app/build/ftxui_demo /usr/local/bin/ftxui_demo
 CMD ["ftxui_demo"]
 ```
 
-![](images/dockerfile/ftxui-cpp/ftxui-cpp1.png)
+![](/images/dockerfile/ftxui-cpp/ftxui-cpp1.png)
 
-![](images/dockerfile/ftxui-cpp/ftxui-cpp2.png)
+![](/images/dockerfile/ftxui-cpp/ftxui-cpp2.png)
 
 ### Собираем контейнер
 
@@ -97,20 +97,20 @@ CMD ["ftxui_demo"]
 docker build -t ftxui-demo .
 ```
 
-![](images/dockerfile/ftxui-cpp/ftxui-cpp3.png)
+![](/images/dockerfile/ftxui-cpp/ftxui-cpp3.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -it --rm ftxui-demo
 ```
 
-![](images/dockerfile/ftxui-cpp/ftxui-cpp4.png)
+![](/images/dockerfile/ftxui-cpp/ftxui-cpp4.png)
 
 Также можно войти в нутрь контейнера
 ```
 docker run -it --entrypoint bash ftxui-demo
 ```
 
-![](images/dockerfile/ftxui-cpp/ftxui-cpp5.png)
+![](/images/dockerfile/ftxui-cpp/ftxui-cpp5.png)
 
 Выйти можно командой `exit`

@@ -26,22 +26,22 @@ COPY index.html /usr/share/nginx/html/index.html
 EXPOSE 80
 ```
 
-![](images/dockerfile/nginx-site/nginx-site1.png)
+![](/images/dockerfile/nginx-site/nginx-site1.png)
 
 ### Собираем создаем и запускаем контейнер
 ```
 docker build -t my-site .
 ```
 
-![](images/dockerfile/nginx-site/nginx-site2.png)
+![](/images/dockerfile/nginx-site/nginx-site2.png)
 
 ```
 docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-site
 ```
 
-![](images/dockerfile/nginx-site/nginx-site3.png)
+![](/images/dockerfile/nginx-site/nginx-site3.png)
 
 ### Проверяем работу
 Проверить работу контейнера можно по адресу http://localhost:8081
 
-![](images/dockerfile/nginx-site/nginx-site4.png)
+![](/images/dockerfile/nginx-site/nginx-site4.png)

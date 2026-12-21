@@ -24,7 +24,7 @@ RUN fpc hello.pas
 CMD ["./hello"]
 ```
 
-![](images/dockerfile/pascal-app/pascal-app1.png)
+![](/images/dockerfile/pascal-app/pascal-app1.png)
 
 ### Собираем контейнер
 
@@ -32,7 +32,7 @@ CMD ["./hello"]
 docker build -t pascal-app .
 ```
 
-![](images/dockerfile/pascal-app/pascal-app2.png)
+![](/images/dockerfile/pascal-app/pascal-app2.png)
 
 ### Проверяем работу
 Запускаем контейнер
@@ -40,4 +40,4 @@ docker build -t pascal-app .
 docker run --rm pascal-app
 ```
 
-![](images/dockerfile/pascal-app/pascal-app3.png)
+![](/images/dockerfile/pascal-app/pascal-app3.png)

@@ -83,9 +83,9 @@ docker run --rm -it \
   qt-docker-app
 ```
 
-![](images/dockerfile/qt5-cpp/qt5-cpp1.png)
+![](/images/dockerfile/qt5-cpp/qt5-cpp1.png)
 
-![](images/dockerfile/qt5-cpp/qt5-cpp2.png)
+![](/images/dockerfile/qt5-cpp/qt5-cpp2.png)
 
 ### Собираем контейнер
 
@@ -93,7 +93,7 @@ docker run --rm -it \
 docker build -t qt-docker-app .
 ```
 
-![](images/dockerfile/qt5-cpp/qt5-cpp3.png)
+![](/images/dockerfile/qt5-cpp/qt5-cpp3.png)
 ### Проверяем работу
 Запускаем контейнер с помощью скрипта
 ```
@@ -101,4 +101,4 @@ chmod +x run.sh
 ./run.sh
 ```
 
-![](images/dockerfile/qt5-cpp/qt5-cpp4.png)
+![](/images/dockerfile/qt5-cpp/qt5-cpp4.png)

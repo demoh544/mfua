@@ -90,9 +90,9 @@ COPY --from=build /app/build/ftxui_wow /usr/local/bin/ftxui_wow
 CMD ["ftxui_wow"]
 ```
 
-![](images/dockerfile/ftxui-wow/ftxui-wow1.png)
+![](/images/dockerfile/ftxui-wow/ftxui-wow1.png)
 
-![](images/dockerfile/ftxui-wow/ftxui-wow2.png)
+![](/images/dockerfile/ftxui-wow/ftxui-wow2.png)
 
 ### Собираем контейнер
 
@@ -100,20 +100,20 @@ CMD ["ftxui_wow"]
 docker build -t ftxui-wow .
 ```
 
-![](images/dockerfile/ftxui-wow/ftxui-wow3.png)
+![](/images/dockerfile/ftxui-wow/ftxui-wow3.png)
 ### Проверяем работу
 Запускаем контейнер
 ```
 docker run -it --rm ftxui-wow
 ```
 
-![](images/dockerfile/ftxui-wow/ftxui-wow4.png)
+![](/images/dockerfile/ftxui-wow/ftxui-wow4.png)
 
 Также можно войти в нутрь контейнера
 ```
 docker run -it --entrypoint bash ftxui-wow
 ```
 
-![](images/dockerfile/ftxui-wow/ftxui-wow5.png)
+![](/images/dockerfile/ftxui-wow/ftxui-wow5.png)
 
 Выйти можно командой `exit`
